@@ -21,7 +21,7 @@ A responsive, interactive EdTech learning platform built with **HTML, CSS and va
 No build step, framework, API keys, or backend is needed.
 
 ## Deploy (Vercel)
-This is a static site. You can import the repository in Vercel or deploy the folder using the Vercel CLI. Framework preset: **Other**; build command: leave blank; output directory: `.`.
+ This is the deploy link: https://skillbridge-frontend-pink.vercel.app
 
 ## GitHub upload
 Create a repository, then upload `index.html`, `style.css`, `script.js`, and `README.md` (or push using Git).
