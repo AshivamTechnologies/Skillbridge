@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkillBridge | Learn. Grow. Achieve.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PUBLIC LANDING PAGE -->
+<div id="homePage">
+  <header class="public-nav">
+    <a class="brand" href="#" onclick="showHome()">
+      <span class="brand-icon">S</span> SkillBridge
+    </a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#courses">Courses</a>
+      <a href="#about">About</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn-light" onclick="showAuth('login')">Log in</button>
+      <button class="btn-primary" onclick="showAuth('signup')">Get Started ↗</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow">YOUR FUTURE STARTS HERE</span>
+      <h1>Learn new skills.<br>Build your <span>future.</span></h1>
+      <p>Discover expert-led courses, learn at your own pace and turn your knowledge into real-world skills with SkillBridge.</p>
+      <div class="hero-actions">
+        <button class="btn-primary large" onclick="showAuth('signup')">Start Learning ↗</button>
+        <button class="btn-light large" onclick="document.getElementById('courses').scrollIntoView({behavior:'smooth'})">Explore Courses</button>
+      </div>
+      <div class="hero-proof">
+        <div class="avatar-stack"><span>👩🏻</span><span>👨🏽</span><span>👩🏾</span></div>
+        <div><strong>Learn something new today</strong><small>Join our learning community</small></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="floating-note note-top">✨ Keep growing every day</div>
+      <div class="preview-window">
+        <div class="preview-head"><span>My Learning Plan</span><span>•••</span></div>
+        <div class="preview-stats">
+          <div><strong>06</strong><small>Courses</small></div>
+          <div><strong>72%</strong><small>Progress</small></div>
+          <div><strong>04</strong><small>Certificates</small></div>
+        </div>
+        <div class="preview-course">
+          <div class="preview-icon green">🐍</div>
+          <div><b>Python for Data Analysis</b><small>24 lessons · Beginner</small>
+          <div class="progress"><span style="width:72%"></span></div></div>
+        </div>
+        <div class="preview-course">
+          <div class="preview-icon purple">🎨</div>
+          <div><b>UI/UX Design</b><small>18 lessons · Beginner</small>
+          <div class="progress"><span style="width:45%"></span></div></div>
+        </div>
+        <div class="preview-course">
+          <div class="preview-icon yellow">📊</div>
+          <div><b>Excel & Dashboards</b><small>20 lessons · Beginner</small>
+          <div class="progress"><span style="width:30%"></span></div></div>
+        </div>
+      </div>
+      <div class="floating-note note-bottom">🏆 Your next achievement awaits!</div>
+    </div>
+  </section>
+
+  <section class="trust-strip">
+    <span>Learn at your own pace</span>
+    <span>✦</span><span>Expert-led learning</span>
+    <span>✦</span><span>Certificates of completion</span>
+  </section>
+
+  <section class="public-section" id="features">
+    <div class="center-heading">
+      <span class="eyebrow">WHY SKILLBRIDGE?</span>
+      <h2>Everything you need to <span>succeed.</span></h2>
+      <p>A learning experience designed around your goals.</p>
+    </div>
+    <div class="feature-grid">
+      <article class="feature-card"><div class="feature-icon green">🎥</div><h3>Video-based Learning</h3><p>Learn through structured video lessons and easy-to-follow modules.</p></article>
+      <article class="feature-card"><div class="feature-icon purple">📝</div><h3>Quizzes & Assignments</h3><p>Test your knowledge and practise what you learn.</p></article>
+      <article class="feature-card"><div class="feature-icon yellow">📈</div><h3>Track Your Progress</h3><p>Monitor your learning journey and celebrate milestones.</p></article>
+      <article class="feature-card"><div class="feature-icon blue">🏅</div><h3>Earn Certificates</h3><p>Showcase your achievements with course completion certificates.</p></article>
+    </div>
+  </section>
+
+  <section class="public-section courses-public" id="courses">
+    <div class="section-title">
+      <div><span class="eyebrow">EXPLORE AND LEARN</span><h2>Popular courses</h2></div>
+      <button class="btn-light" onclick="showAuth('signup')">View all courses →</button>
+    </div>
+    <div class="public-course-grid" id="publicCourses"></div>
+  </section>
+
+  <section class="cta-section" id="about">
+    <span class="eyebrow">YOUR LEARNING JOURNEY BEGINS</span>
+    <h2>Small steps today.<br>Big achievements tomorrow.</h2>
+    <p>Take charge of your learning and start building the future you imagine.</p>
+    <button class="btn-primary large" onclick="showAuth('signup')">Join SkillBridge ↗</button>
+  </section>
+
+  <footer><a class="brand" href="#"><span class="brand-icon">S</span> SkillBridge</a><p>© 2026 SkillBridge. Learn. Grow. Achieve.</p><p>Made for curious minds.</p></footer>
+</div>
+
+<!-- AUTHENTICATION -->
+<div id="authPage" class="hidden">
+  <div class="auth-side">
+    <a class="brand" href="#" onclick="showHome()"><span class="brand-icon">S</span> SkillBridge</a>
+    <div class="auth-message"><span class="eyebrow">WELCOME TO YOUR NEXT CHAPTER</span>
+      <h1>Knowledge is the bridge to opportunity.</h1>
+      <p>Learn new skills, explore new possibilities and grow with every lesson.</p>
+      <div class="auth-decoration">✦</div>
+    </div>
+    <small>© 2026 SkillBridge</small>
+  </div>
+  <div class="auth-main">
+    <button class="back-home" onclick="showHome()">← Back to home</button>
+    <div class="auth-box">
+      <div class="auth-tabs">
+        <button id="loginTab" class="active" onclick="showAuth('login')">Log in</button>
+        <button id="signupTab" onclick="showAuth('signup')">Create account</button>
+      </div>
+      <h2 id="authTitle">Welcome back!</h2>
+      <p id="authSubtitle">Log in to continue your learning journey.</p>
+      <form id="authForm">
+        <div class="field" id="nameField" hidden>
+          <label>Full name</label><input id="fullName" placeholder="Enter your name">
+        </div>
+        <div class="field">
+          <label>Email address</label><input id="email" type="email" placeholder="you@example.com" required>
+        </div>
+        <div class="field">
+          <label>Password</label><div class="password-wrap"><input id="password" type="password" placeholder="At least 6 characters" required><button type="button" onclick="togglePassword()">Show</button></div>
+        </div>
+        <div class="field" id="roleField" hidden>
+          <label>Join as</label>
+          <select id="role"><option value="student">Student</option><option value="instructor">Instructor</option></select>
+        </div>
+        <p id="authError" class="error-message"></p>
+        <button class="btn-primary full" id="authSubmit">Log in →</button>
+      </form>
+      <p class="auth-switch" id="authSwitch">New to SkillBridge? <a onclick="showAuth('signup')">Create an account</a></p>
+      <div class="demo-note"><b>Demo access</b><br>Sign up with any valid email and a password of at least 6 characters. Your demo account is saved in this browser.</div>
+    </div>
+  </div>
+</div>
+
+<!-- APPLICATION -->
+<div id="appPage" class="hidden">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#" onclick="nav('dashboard')"><span class="brand-icon">S</span> SkillBridge</a>
+    <div class="side-label">LEARNING SPACE</div>
+    <button class="side-link active" data-view="dashboard" onclick="nav('dashboard')">▦ <span>Dashboard</span></button>
+    <button class="side-link" data-view="marketplace" onclick="nav('marketplace')">⌕ <span>Explore Courses</span></button>
+    <button class="side-link student-only" data-view="mycourses" onclick="nav('mycourses')">▤ <span>My Learning</span></button>
+    <button class="side-link student-only" data-view="certificates" onclick="nav('certificates')">🏅 <span>Certificates</span></button>
+    <div class="side-label instructor-only">TEACHING</div>
+    <button class="side-link instructor-only" data-view="instructor" onclick="nav('instructor')">▣ <span>Instructor Studio</span></button>
+    <div class="sidebar-bottom">
+      <div class="profile-mini"><div class="profile-avatar" id="profileAvatar">S</div><div><b id="profileName">Student</b><small id="profileRole">Student</small></div></div>
+      <button class="side-link logout" onclick="logout()">↪ <span>Log out</span></button>
+    </div>
+  </aside>
+
+  <main class="app-main">
+    <header class="app-topbar">
+      <button class="mobile-menu" onclick="toggleSidebar()">☰</button>
+      <div><small>SKILLBRIDGE / <span id="pageCrumb">DASHBOARD</span></small><h2 id="pageTitle">My Learning Dashboard</h2></div>
+      <div class="top-user"><span id="topGreeting">Welcome</span><div class="profile-avatar">S</div></div>
+    </header>
+    <div class="app-content" id="appContent"></div>
+  </main>
+</div>
+
+<div id="toast" class="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
